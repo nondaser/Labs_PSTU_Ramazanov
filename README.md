@@ -17,6 +17,9 @@
 | 2 | lab1     | 13.10 | ready  |
 | 3 | lab2     | 13.10 | ready  |
 | 4 | lab3     | 20.10 | ready  |
-| 5 | lab4     | 20.10 | ready  |
+| 5 | lab4     | ----- | ready  |
+| 6 | lab5     | ----- | ready  |
+| 7 | lab6     | ----- | ready  |
+| 8 | lab7     | ----- | ready  |
 
 
