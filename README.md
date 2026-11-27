@@ -21,5 +21,6 @@
 | 6 | lab5     | ----- | ready  |
 | 7 | lab6     | ----- | ready  |
 | 8 | lab7     | ----- | ready  |
+| 9 | lab8     | ----- | ready  |
 
 
