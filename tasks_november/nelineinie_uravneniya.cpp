@@ -8,12 +8,14 @@ using namespace std;
 typedef double (*fptr)(double);
 
 // 1. Функция уравнения F(x) = 0
-double F(double x) {
+double F(double x) 
+{
     return sqrt(1.0 - 0.4 * x * x) - asin(x);
 }
 
 // 2. Производная F'(x) для метода Ньютона
-double dF(double x) {
+double dF(double x) 
+{
     return (-0.4 * x) / sqrt(1.0 - 0.4 * x * x) - 1.0 / sqrt(1.0 - x * x);
 }
 
@@ -23,9 +25,11 @@ double phi(double x) {
 }
 
 // Метод половинного деления (принимает указатель на функцию f)
-double bisection(fptr f, double a, double b, double eps) {
+double bisection(fptr f, double a, double b, double eps) 
+{
     double x = 0;
-    while ((b - a) > eps) {
+    while ((b - a) > eps)
+     {
         x = (a + b) / 2.0;
         if ((*f)(a) * (*f)(x) < 0)
             b = x;
@@ -36,9 +40,11 @@ double bisection(fptr f, double a, double b, double eps) {
 }
 
 // Метод итераций (принимает указатель на функцию f_iter)
-double iteration(fptr f_iter, double x0, double eps) {
+double iteration(fptr f_iter, double x0, double eps) 
+{
     double x1 = (*f_iter)(x0);
-    while (fabs(x1 - x0) > eps) {
+    while (fabs(x1 - x0) > eps) 
+    {
         x0 = x1;
         x1 = (*f_iter)(x0);
     }
@@ -46,9 +52,11 @@ double iteration(fptr f_iter, double x0, double eps) {
 }
 
 // Метод Ньютона (принимает указатели на f и её производную df)
-double newton(fptr f, fptr df, double x0, double eps) {
+double newton(fptr f, fptr df, double x0, double eps) 
+{
     double x1 = x0 - (*f)(x0) / (*df)(x0);
-    while (fabs(x1 - x0) > eps) {
+    while (fabs(x1 - x0) > eps) 
+    {
         x0 = x1;
         x1 = x0 - (*f)(x0) / (*df)(x0);
     }
